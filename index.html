@@ -1,66 +1,86 @@
 <!doctype html>
-<html lang="en">
+<html lang="km">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>J2P Cambodia | J2P MART</title>
+  <meta name="description" content="តំណផ្លូវការរបស់ J2P MART៖ ទីតាំងហាង Facebook TikTok Instagram និង Telegram">
   <meta name="theme-color" content="#14743f">
-  <meta name="description" content="Connect with J2P Cambodia — location, Facebook, TikTok, Instagram and Telegram.">
-  <title>J2P Cambodia | Connect With Us</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="J2P Cambodia | J2P MART">
+  <meta property="og:description" content="ទីតាំងហាង Facebook TikTok Instagram និង Telegram ផ្លូវការ">
+  <meta property="og:url" content="https://itj2pcambodia-debug.github.io/j2p-cambodia/">
+  <meta property="og:image" content="https://itj2pcambodia-debug.github.io/j2p-cambodia/j2p-logo.webp">
+  <link rel="icon" href="j2p-logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap">
   <style>
-    :root{--green:#14743f;--red:#c51f2b;--orange:#f04b23;--ink:#17231c;--muted:#68756d;--line:#e7eee9}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--ink);
-      background:radial-gradient(circle at 50% 0%,#f1fff5 0,#fff 48%);padding:28px 16px}
-    .wrap{max-width:480px;margin:0 auto}
-    .card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px 22px 22px;
-      box-shadow:0 18px 55px rgba(20,116,63,.09);text-align:center;position:relative;overflow:hidden}
-    .card:before{content:"";height:8px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,var(--red) 0 34%,var(--orange) 34% 50%,var(--green) 50%)}
-    .logo{width:150px;height:150px;object-fit:contain;display:block;margin:8px auto 14px}
-    h1{font-size:27px;letter-spacing:1.5px;margin:0;color:var(--green)}
-    .tag{margin:8px 0 5px;color:var(--red);font-weight:700;letter-spacing:2px;font-size:12px}
-    .intro{margin:0 auto 23px;color:var(--muted);font-size:14px;line-height:1.6}
-    .links{display:grid;gap:11px}
-    .link{display:flex;align-items:center;gap:13px;text-decoration:none;text-align:left;padding:14px 15px;
-      border:1px solid var(--line);border-radius:15px;color:var(--ink);background:#fff;transition:.18s ease}
-    .link:hover{border-color:#b7d7c2;transform:translateY(-1px);box-shadow:0 7px 18px rgba(20,116,63,.08)}
-    .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;flex:none}
-    .map{background:#14743f}.fb{background:#1877f2}.tt{background:#171717}.ig{background:linear-gradient(135deg,#7952d8,#e1306c,#f9a23b)}.tg{background:#229ed9}
-    .label{font-weight:700;font-size:15px;display:block}.sub{font-size:12px;color:var(--muted);display:block;margin-top:3px}
-    .arrow{margin-left:auto;color:#9aa79f;font-size:22px}
-    footer{font-size:11px;color:#8a968e;margin-top:22px;line-height:1.6}
-    .brandline{height:4px;border-radius:9px;background:linear-gradient(90deg,var(--red),var(--orange),var(--green));margin:20px 8px 0}
+    :root{--green:#14743f;--red:#c51f2b;--ink:#17231c;--muted:#55635a;--line:#dbe5de}
+    *{box-sizing:border-box;margin:0}
+    body{min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);
+      font:400 16px/1.6 "Kantumruy Pro","Khmer OS",system-ui,sans-serif;border-top:6px solid var(--red)}
+    main{flex:1;width:100%;max-width:480px;margin:0 auto;padding:24px 20px 32px}
+    header{text-align:center;margin-bottom:24px}
+    .logo{width:136px;height:136px;object-fit:contain;display:block;margin:0 auto 10px}
+    h1{font-size:28px;line-height:1.3;color:var(--green)}
+    header p{color:var(--muted)}
+    .main-actions{display:grid;gap:10px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:10px 18px;border-radius:12px;
+      color:#fff;font-weight:700;font-size:18px;text-decoration:none;transition:background-color .15s}
+    .btn svg{width:24px;height:24px;fill:currentColor;flex:none}
+    .btn.map{background:var(--red)} .btn.map:hover{background:#a11620}
+    .btn.chat{background:var(--green)} .btn.chat:hover{background:#0e5a30}
+    h2{font-size:17px;font-weight:600;margin:28px 0 4px}
+    ul{list-style:none;padding:0}
+    li+li{border-top:1px solid var(--line)}
+    .link{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 6px;color:inherit;text-decoration:none;border-radius:8px;transition:background-color .15s}
+    .link:hover{background:#f1f7f3}
+    .ico{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;flex:none;color:#fff}
+    .ico svg{width:24px;height:24px;fill:currentColor}
+    .fb{background:#0866ff} .tt{background:#111} .tg{background:#229ed9}
+    .ig{background:linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af)}
+    .txt{flex:1;min-width:0} .txt b,.txt small{display:block;line-height:1.45}
+    .txt b{font-weight:600;font-size:17px} .txt small{font-size:14px;color:var(--muted)}
+    .go{width:20px;height:20px;flex:none;fill:none;stroke:#7b8a81;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+    footer{background:var(--green);color:#fff;text-align:center;font-size:14px;padding:14px 20px}
+    @media (prefers-reduced-motion:reduce){a{transition:none!important}}
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <section class="card">
-      <img class="logo" src="j2p-logo.webp" alt="J2P Cambodia logo">
-      <h1>J2P CAMBODIA</h1>
-      <div class="tag">WELCOME TO J2P MART</div>
-      <p class="intro">Connect with us through our official channels.</p>
-      <nav class="links" aria-label="J2P Cambodia links">
-        <a class="link" href="https://www.google.com/maps/place/J2P+MART/@11.6415147,104.9173975,18.76z/data=!4m7!3m6!1s0x31095300559a58df:0xfc345c56ff93b703!4b1!8m2!3d11.6418125!4d104.9176875!16s%2Fg%2F11z_gmtjz7?entry=ttu" target="_blank" rel="noopener">
-          <span class="ico map">⌖</span><span><span class="label">Google Maps</span><span class="sub">Find J2P MART</span></span><span class="arrow">›</span>
-        </a>
-        <a class="link" href="https://www.facebook.com/J2PCambodia" target="_blank" rel="noopener">
-          <span class="ico fb">f</span><span><span class="label">Facebook</span><span class="sub">Follow J2P Cambodia</span></span><span class="arrow">›</span>
-        </a>
-        <a class="link" href="https://www.tiktok.com/@j2p.cambodia" target="_blank" rel="noopener">
-          <span class="ico tt">♪</span><span><span class="label">TikTok</span><span class="sub">@j2p.cambodia</span></span><span class="arrow">›</span>
-        </a>
-        <a class="link" href="https://www.instagram.com/j2pcambodia/" target="_blank" rel="noopener">
-          <span class="ico ig">◎</span><span><span class="label">Instagram</span><span class="sub">@j2pcambodia</span></span><span class="arrow">›</span>
-        </a>
-        <a class="link" href="https://t.me/j2pCambodias" target="_blank" rel="noopener">
-          <span class="ico tg">➤</span><span><span class="label">Telegram Channel</span><span class="sub">Join our channel</span></span><span class="arrow">›</span>
-        </a>
-        <a class="link" href="https://t.me/j2pCambodia" target="_blank" rel="noopener">
-          <span class="ico tg">➤</span><span><span class="label">Telegram</span><span class="sub">Contact J2P Cambodia</span></span><span class="arrow">›</span>
-        </a>
-      </nav>
-      <div class="brandline"></div>
-      <footer>J2P CAMBODIA · OFFICIAL LINKS<br>Thank you for connecting with us.</footer>
+  <main>
+    <header>
+      <img class="logo" src="j2p-logo.webp" width="136" height="136" alt="ឡូហ្គោ J2P Cambodia">
+      <h1>J2P Cambodia</h1>
+      <p>សូមស្វាគមន៍មកកាន់ J2P MART</p>
+    </header>
+    <div class="main-actions">
+      <a class="btn map" href="https://www.google.com/maps/place/J2P+MART/@11.6415147,104.9173975,18.76z/data=!4m7!3m6!1s0x31095300559a58df:0xfc345c56ff93b703!4b1!8m2!3d11.6418125!4d104.9176875!16s%2Fg%2F11z_gmtjz7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg>មើលទីតាំងហាង</a>
+      <a class="btn chat" href="https://t.me/j2pCambodia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>ឆាតតាម Telegram</a>
+    </div>
+    <section aria-labelledby="follow">
+      <h2 id="follow">តាមដានយើង</h2>
+      <ul>
+        <li><a class="link" href="https://www.facebook.com/J2PCambodia" target="_blank" rel="noopener">
+          <span class="ico fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>
+          <span class="txt"><b>Facebook</b><small>J2PCambodia</small></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a></li>
+        <li><a class="link" href="https://www.tiktok.com/@j2p.cambodia" target="_blank" rel="noopener">
+          <span class="ico tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>
+          <span class="txt"><b>TikTok</b><small>@j2p.cambodia</small></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a></li>
+        <li><a class="link" href="https://www.instagram.com/j2pcambodia/" target="_blank" rel="noopener">
+          <span class="ico ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>
+          <span class="txt"><b>Instagram</b><small>@j2pcambodia</small></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a></li>
+        <li><a class="link" href="https://t.me/j2pCambodias" target="_blank" rel="noopener">
+          <span class="ico tg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+          <span class="txt"><b>Telegram Channel</b><small>@j2pCambodias</small></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a></li>
+      </ul>
     </section>
   </main>
+  <footer>អរគុណសម្រាប់ការគាំទ្រ J2P MART</footer>
 </body>
 </html>
